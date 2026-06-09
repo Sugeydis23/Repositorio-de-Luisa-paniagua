@@ -1,2 +1,1 @@
-# Repositorio-de-Luisa-paniagua
-Ejercicio 2
+Luis Alberto Vasquez Canales
